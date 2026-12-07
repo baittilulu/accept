@@ -21,6 +21,7 @@ export interface TextItem {
   color: string;
   font: string;
   scale: number;
+  rotation?: number;
 }
 
 export interface Strip {
